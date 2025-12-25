@@ -1,0 +1,1 @@
+{"alpha": 7.943282347242822e-05, "gamma": 0.995, "tau": 0.005, "batch_size": 256, "memory_size": 256000, "min_epsilon": 0.01}
